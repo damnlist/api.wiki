@@ -14,8 +14,8 @@ lista wpisanych zdarzeń kalendarza dla klienta:
             "allDay": false,
             "user": {
                 "id": 16,
-                "name": "mariusz+signup@limtel.com",
-                "avatar": "http://avatar.lowdesk.com/avatar?text=mariusz+signup@limtel.com"
+                "name": "mariusz+signup@example.com",
+                "avatar": "http://avatar.damnlist.com/avatar?text=mariusz+signup@example.com"
             },
             "end": "2016-05-30 16:00",
             "clientName": "Test"
@@ -44,8 +44,8 @@ dodanie zdarzenia do kalendarza:
         "allDay": false,
         "user": {
             "id": 16,
-            "name": "mariusz+signup@limtel.com",
-            "avatar": "http://avatar.lowdesk.com/avatar?text=mariusz+signup@limtel.com"
+            "name": "mariusz+signup@example.com",
+            "avatar": "http://avatar.damnlist.com/avatar?text=mariusz+signup@example.com"
         },
         "end": "2016-06-10 13:00",
         "clientName": "Test"

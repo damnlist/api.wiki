@@ -10,8 +10,8 @@ lista notatek klienta:
             "id": 21,
             "user": {
                 "id": 16,
-                "name": "mariusz+signup@limtel.com",
-                "avatar": "http://avatar.lowdesk.com/avatar?text=mariusz+signup@limtel.com"
+                "name": "mariusz+signup@example.com",
+                "avatar": "http://avatar.damnlist.com/avatar?text=mariusz+signup@example.com"
             },
             "content": "Test note 123",
             "createdAt": {
@@ -24,8 +24,8 @@ lista notatek klienta:
             "id": 22,
             "user": {
                 "id": 16,
-                "name": "mariusz+signup@limtel.com",
-                "avatar": "http://avatar.lowdesk.com/avatar?text=mariusz+signup@limtel.com"
+                "name": "mariusz+signup@example.com",
+                "avatar": "http://avatar.damnlist.com/avatar?text=mariusz+signup@example.com"
             },
             "content": "Test note 2",
             "createdAt": {
@@ -51,8 +51,8 @@ dodanie notatki do klienta:
         "id": 23,
         "user": {
             "id": 16,
-            "name": "mariusz+signup@limtel.com",
-            "avatar": "http://avatar.lowdesk.com/avatar?text=mariusz+signup@limtel.com"
+            "name": "mariusz+signup@example.com",
+            "avatar": "http://avatar.damnlist.com/avatar?text=mariusz+signup@example.com"
         },
         "content": "Note text",
         "createdAt": {

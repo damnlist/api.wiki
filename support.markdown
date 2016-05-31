@@ -11,7 +11,7 @@ pobranie listy wiadomości:
             "user": {
                 "id": 1,
                 "name": "Administrator",
-                "avatar": "http://avatar.lowdesk.com/avatar?text=Administrator"
+                "avatar": "http://avatar.damnlist.com/avatar?text=Administrator"
             },
             "content": "test2",
             "solving": false,
@@ -26,7 +26,7 @@ pobranie listy wiadomości:
             "user": {
                 "id": 1,
                 "name": "Administrator",
-                "avatar": "http://avatar.lowdesk.com/avatar?text=Administrator"
+                "avatar": "http://avatar.damnlist.com/avatar?text=Administrator"
             },
             "content": "test1",
             "solving": false,
@@ -54,7 +54,7 @@ dodanie wiadomości:
         "user": {
             "id": 1,
             "name": "Administrator",
-            "avatar": "http://avatar.lowdesk.com/avatar?text=Administrator"
+            "avatar": "http://avatar.damnlist.com/avatar?text=Administrator"
         },
         "content": "test 3",
         "solving": false,
