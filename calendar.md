@@ -1,7 +1,7 @@
-## Kalendarz klienta
+## Client calendar
 
 #### GET '/list/{listId}/client/{clientId}/calendar'
-lista wpisanych zdarzeń kalendarza dla klienta:
+Getting list of all calendar event of a client
 ```
 {
     "status": "ok",
@@ -32,7 +32,7 @@ lista wpisanych zdarzeń kalendarza dla klienta:
     "dateEnd": "10/06/2016 13:00"
 }
 ```
-dodanie zdarzenia do kalendarza:
+adding new event to calendar:
 ```
 {
     "status": "ok",
@@ -53,7 +53,7 @@ dodanie zdarzenia do kalendarza:
 }
 ```
 #### DELETE '/list/{listId}/client/{clientId}/calendar/{calendarId}'
-usunięcie zdarzenia z kalendarza
+delete event from calendar
 ```
 {
     "status": "ok"
