@@ -1,7 +1,7 @@
 ## Assets
 
 #### GET '/list/{listId}/client/{clientId}/assets'
-pobranie listy assetów wybranego klienta:
+getting list of client assets:
 ```
 {
     "status": "ok",
@@ -33,7 +33,7 @@ pobranie listy assetów wybranego klienta:
     "expiresAt": "10/06/2016 12:00"
 }
 ```
-dodanie nowego assetu:
+adding new asset:
 ```
 {
     "status": "ok",
@@ -63,7 +63,7 @@ dodanie nowego assetu:
     "expiresAt": "10/06/2016 12:00"
 }
 ```
-edycja assetu:
+edit asset:
 ```
 {
     "status": "ok",
@@ -86,7 +86,7 @@ edycja assetu:
 ```
 
 #### DELETE '/list/{listId}/client/{clientId}/assets/{assetId}'
-usunięcie assetu:
+delete asset:
 ```
 {
     "status": "ok"
