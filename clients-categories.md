@@ -1,12 +1,12 @@
-## Klient - przypisane kategorie
+## Client - assigned categories
 
 #### PUT '/list/{listId}/client/{clientId}/categories'
 ```
 {
-    "id": 19 <-- id przypisywanej kategorii
+    "id": 19 <-- id of assigned category
 }
 ```
-zwraca:
+return:
 ```
 {
     "status": "ok"
@@ -14,7 +14,7 @@ zwraca:
 ```
 
 #### DELETE '/list/{listId}/client/{clientId}/categories/{categoryId}'
-odznaczenie kategorii klienta:
+removing category from client, return:
 ```
 {
     "status": "ok"
