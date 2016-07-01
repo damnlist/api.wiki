@@ -1,7 +1,7 @@
-## Pola dodatkowe
+## Additional fields
 
 #### GET '/list/{listId}/customFields'
-lista pól dodatkowych:
+list of additional fields on the list:
 ```
 {
     "status": "ok",
@@ -43,7 +43,7 @@ lista pól dodatkowych:
     "client_id":89
 }
 ```
-dodanie pola dodatkowego, z parameterm client_id jeśli chcemy przypisać pole tylko dla jednego klienta
+Adding additional field with client_id parameter if we want to add this field only to single client card
 ```
 {
     "status": "ok",
@@ -61,7 +61,7 @@ dodanie pola dodatkowego, z parameterm client_id jeśli chcemy przypisać pole t
 }
 ```
 #### DELETE '/list/{listId}/customFields/{customFieldId}'
-usuwanie pola dodatkowego:
+deleting additional field:
 ```
 {
     "status": "ok"
