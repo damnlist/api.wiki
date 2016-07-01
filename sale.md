@@ -1,7 +1,7 @@
-## Sprzedaż
+## Sales
 
 #### GET '/list/{listId}/client/{clientId}/sales'
-lista sprzedaży klienta:
+list of client sales:
 ```
 {
     "status": "ok",
@@ -33,7 +33,7 @@ lista sprzedaży klienta:
     "type": 2
 }
 ```
-dodanie sprzedaży:
+adding sale:
 ```
 {
     "status": "ok",
@@ -55,7 +55,7 @@ dodanie sprzedaży:
     "type": 3
 }
 ```
-edycja sprzedaży:
+edit sale:
 ```
 {
     "status": "ok",
@@ -70,7 +70,7 @@ edycja sprzedaży:
 ```
 
 #### DELETE '/list/{listId}/client/{clientId}/sales/{saleId}'
-usunięcie sprzedaży:
+delete sale:
 ```
 {
     "status": "ok"
@@ -82,10 +82,10 @@ usunięcie sprzedaży:
 {
     "text": "Test 123"
 }
-lub
-plik w parametrze POST 'file'
+or
+file in a parameter POST 'file'
 ```
-dodanie szczegółu sprzedaży:
+adding details to a sale:
 ```
 {
     "status": "ok",
@@ -98,7 +98,7 @@ dodanie szczegółu sprzedaży:
     }
 }
 
-lub
+or
 
 {
     "status": "ok",
@@ -122,7 +122,7 @@ lub
 ```
 
 #### DELETE '/list/{listId}/client/{clientId}/sale/{saleId}/details/{detailId}'
-usuwanie szczegółu:
+deleteing detail:
 ```
 {
     "status": "ok"
@@ -130,7 +130,7 @@ usuwanie szczegółu:
 ```
 
 #### PUT '/list/{listId}/client/{clientId}/sale/{saleId}/details/{detailId}/toggleCheck'
-oznaczenie lub odznaczenie szczegółu:
+mark or unmark detail as completed:
 ```
 {
     "status": "ok",
