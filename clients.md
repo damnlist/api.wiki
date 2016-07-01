@@ -1,9 +1,9 @@
 ## Klienci
 
 #### GET '/list/{listId}/clients'
-pobranie listy klientów, opcjonalne parametry GET
-+ page: numer strony
-+ q: wyszukiwarka
+geting clients list, option GET parameters
++ page: page number
++ q: search query
 
 
 ```
@@ -84,7 +84,7 @@ pobranie listy klientów, opcjonalne parametry GET
 ```
 
 #### GET '/list/{listId}/clients/{clientId}'
-pobiera dane klienta:
+get client data:
 ```
 {
     "status": "ok",
@@ -137,7 +137,7 @@ pobiera dane klienta:
     "phone": "+48123456789"
 }
 ```
-dodanie klienta:
+add client
 ```
 {
     "status": "ok",
@@ -163,7 +163,7 @@ dodanie klienta:
     "name": "Client name 123"
 }
 ```
-edycja klienta:
+edit client:
 ```
 {
     "status": "ok",
@@ -205,7 +205,7 @@ edycja klienta:
 ```
 
 #### DELETE '/list/{listId}/clients/{clientId}'
-usunięcia klienta:
+delete client:
 ```
 {
     "status": "ok"
