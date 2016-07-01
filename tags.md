@@ -1,4 +1,4 @@
-## Tagi
+## Tags
 
 #### POST '/list/{listId}/client/{clientId}/tags'
 ```
@@ -7,7 +7,7 @@
     "color": 1
 }
 ```
-dodanie taga do klienta:
+adding tag to client:
 ```
 {
     "status": "ok",
@@ -19,7 +19,7 @@ dodanie taga do klienta:
 }
 ```
 #### DELETE '/list/{listId}/client/{clientId}/tags/{tagId}'
-usunięcia taga:
+removing tag:
 ```
 {
     "status": "ok"
