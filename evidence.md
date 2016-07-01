@@ -1,7 +1,7 @@
-## Ewidencja
+## Evidence
 
 #### GET '/list/{listId}/client/{clientId}/evidences'
-zwraca elementy z evidencji klienta:
+getting evidence records of a client:
 ```
 {
     "status": "ok",
@@ -50,7 +50,7 @@ zwraca elementy z evidencji klienta:
 	"number": "number"
 }
 ```
-dodanie do ewidencji:
+adding evidence:
 ```
 {
     "status": "ok",
@@ -74,7 +74,7 @@ dodanie do ewidencji:
 	"number": "number2"
 }
 ```
-edycja ewidencji:
+edit evidence:
 ```
 {
     "status": "ok",
@@ -92,7 +92,7 @@ edycja ewidencji:
 }
 ```
 #### DELETE '/list/{listId}/client/{clientId}/evidences/{evidenceId}'
-usunięcie z ewidencji:
+delete from evidence:
 ```
 {
     "status": "ok"
@@ -105,7 +105,7 @@ usunięcie z ewidencji:
 	"number": "number"
 }
 ```
-dodanie szczegółu do ewidencji:
+add detail to evidence:
 ```
 {
     "status": "ok",
@@ -128,7 +128,7 @@ dodanie szczegółu do ewidencji:
 	"number": "number 2"
 }
 ```
-edycja szczegółu:
+edit detail from evidence record:
 ```
 {
     "status": "ok",
@@ -146,7 +146,7 @@ edycja szczegółu:
 ```
 
 #### DELETE '/list/{listId}/client/{clientId}/evidence/{evidenceId}/details/{detailId}'
-usunięcie szczegółu:
+delete detail  from evidence record:
 ```
 {
     "status": "ok"
