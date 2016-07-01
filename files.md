@@ -1,7 +1,7 @@
-## Pliki klienta
+## Files - Client card
 
 #### GET '/list/{listId}/client/{clientId}/files'
-lista plików klienta:
+list of client files:
 ```
 {
     "status": "ok",
@@ -20,10 +20,10 @@ lista plików klienta:
 }
 ```
 #### GET '/list/{listId}/client/{clientId}/files/{fileId}'
-pobranie pliku, zwraca plik
+get file
 
 #### POST '/list/{listId}/client/{clientId}/files'
-parametr POST 'file' z plikiem, zwraca:
+parameter POST 'file' with file, returns:
 ```
 {
     "status": "ok",
@@ -40,7 +40,7 @@ parametr POST 'file' z plikiem, zwraca:
 }
 ```
 #### DELETE '/list/{listId}/client/{clientId}/files/{fileId}'
-usunięcie pliku:
+delete the file:
 ```
 {
     "status": "ok"
