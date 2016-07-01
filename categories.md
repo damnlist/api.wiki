@@ -1,7 +1,7 @@
 ## Kategorie
 
 #### GET '/list/{listId}/categories'
-zwraca kategorie konkretnej listy:
+return categories of a list:
 ```
 {
     "status": "ok",
@@ -31,7 +31,7 @@ zwraca kategorie konkretnej listy:
 ``{"name": "Category 3"}``
 
   
-dodanie kategorii:
+add category:
 ```
 {
     "status": "ok",
@@ -65,7 +65,7 @@ dodanie kategorii:
 }
 ```
 #### DELETE '/list/{listId}/categories/{categoryId}'
-usunięcie kategorii:
+delete category:
 ```
 {
     "status": "ok"
