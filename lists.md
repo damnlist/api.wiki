@@ -1,7 +1,7 @@
-## Listy
+## Lists
 
 #### GET '/lists'
-pobiera listy użytkownika, odpowiedz:
+get users lists:
 ```
 {
     "status": "ok",
@@ -23,7 +23,7 @@ pobiera listy użytkownika, odpowiedz:
 ```
 {"name": "List 2"}
 ```
-dodanie listy, odpowiedz:
+add list, answer:
 ```
 {
     "status": "ok",
@@ -43,7 +43,7 @@ dodanie listy, odpowiedz:
 ```
 {"name": "List 1232"}
 ```
-edycja listy, odpowiedz:
+edit list, answer:
 ```
 {
     "status": "ok",
@@ -60,7 +60,7 @@ edycja listy, odpowiedz:
 }
 ```
 #### DELETE '/lists/{listId}'
-usunięcie listy, odpowiedz:
+delete list, answer:
 ```
 {
     "status": "ok"
