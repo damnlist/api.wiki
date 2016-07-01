@@ -1,7 +1,7 @@
-## Notatki do klienta
+## Notes
 
 #### GET '/list/{listId}/client/{clientId}/notes'
-lista notatek klienta:
+client notes:
 ````
 {
     "status": "ok",
@@ -43,7 +43,7 @@ lista notatek klienta:
     "content": "Note text"
 }
 ```
-dodanie notatki do klienta:
+adding note:
 ```
 {
     "status": "ok",
@@ -64,7 +64,7 @@ dodanie notatki do klienta:
 }
 ```
 #### DELETE '/list/{listId}/client/{clientId}/notes/{noteId}'
-usunięcie notatki:
+deleting note:
 ```
 {
     "status": "ok"
