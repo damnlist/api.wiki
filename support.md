@@ -1,7 +1,7 @@
 ## Support
 
 #### GET '/list/{listId}/client/{clientId}/support'
-pobranie listy wiadomości:
+Get support feed from client card:
 ```
 {
     "status": "ok",
@@ -45,7 +45,7 @@ pobranie listy wiadomości:
 	"content": "test 3"
 }
 ```
-dodanie wiadomości:
+Add answer to the feed:
 ```
 {
     "status": "ok",
@@ -67,14 +67,14 @@ dodanie wiadomości:
 }
 ```
 #### DELETE '/list/{listId}/client/{clientId}/support/{supportId}'
-usunięcie wiadomości:
+Delete message from the feed:
 ```
 {
     "status": "ok"
 }
 ```
 #### PUT '/list/{listId}/client/{clientId}/support/solve'
-oznaczenie support jako rozwiązany:
+mark problem as solved:
 ```
 {
     "status": "ok"
